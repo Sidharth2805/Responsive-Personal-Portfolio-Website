@@ -1,0 +1,301 @@
+/* ===============================
+   GLOBAL RESET
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff1f5;
+    color: #1f2937;
+    line-height: 1.6;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+header {
+    background: #3f0d2e;
+    padding: 18px 0;
+}
+
+nav {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #fbcfe8;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+}
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 10%;
+    flex-wrap: wrap;
+    background: linear-gradient(to right, #fff1f5, #ffe4ec);
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 58px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero-text span {
+    color: #ec4899;
+}
+
+.hero-text h3 {
+    font-size: 28px;
+    color: #be185d;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 22px;
+    line-height: 1.9;
+    color: #374151;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 34px;
+    background: #db4490;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #be185d;
+    transform: translateY(-3px);
+}
+
+.hero-img img {
+    width: 320px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+/* ===============================
+   SECTIONS
+================================ */
+.section {
+    padding: 90px 10%;
+}
+
+.section:nth-child(even) {
+    background-color: #ffe4ec;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 30px;
+    color: #be185d;
+}
+
+/* ===============================
+   ABOUT
+================================ */
+#about h2 {
+    text-align: left;
+}
+
+#about p {
+    font-size: 22px;
+    line-height: 2;
+    text-align: left;
+    max-width: 850px;
+}
+
+/* ===============================
+   SKILLS
+================================ */
+.skills-grid {
+    max-width: 900px;
+    margin: 40px auto 0 auto;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 28px;
+    margin-bottom: 22px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(236,72,153,0.08);
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.skill-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 35px rgba(236,72,153,0.18);
+}
+
+.skill-item span:first-child {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.level {
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.advanced,
+.intermediate {
+    background-color: #fbcfe8;
+    color: #9d174d;
+}
+
+/* ===============================
+   EDUCATION SECTION UPGRADE
+================================ */
+
+.edu {
+    margin-bottom: 30px;
+}
+
+.edu h3 {
+    font-size: 26px;        /* Degree / School Name */
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.edu p {
+    font-size: 22px;        /* Details */
+    line-height: 1.9;
+    color: #374151;
+}
+
+/* ===============================
+   PROJECTS
+================================ */
+.project-card {
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 25px rgba(236,72,153,0.15);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(236,72,153,0.25);
+}
+
+.project-card h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #be185d;
+}
+
+.project-card p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* ===============================
+   CONTACT
+================================ */
+#contact h2 {
+    font-size: 38px;
+}
+
+#contact p {
+    font-size: 21px;
+    line-height: 1.9;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+footer {
+    background: #630e46;
+    color: #fbcfe8;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 40px;
+    }
+
+    .hero-text h3 {
+        font-size: 22px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+
+    .project-card h3 {
+        font-size: 22px;
+    }
+
+    .project-card p {
+        font-size: 18px;
+    }
+
+    nav ul {
+        display: none;
+    }
+}
